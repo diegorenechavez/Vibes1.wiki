@@ -25,3 +25,17 @@
 |`updated_at`| datetime| not null|	
 
 * `user_id` references the `users` table. A user has many boards and a board belongs to a user.
+
+
+
+
+# **`pins`**
+|column name   	| data type  	|details/constraints |   	
+|---	|---	|---	|
+|`id`   	|  integer | not null, primary key    	|   	
+| `description`  	| string  |not null   	|   	
+|  `board_id` 	| id  | not null 	|   
+|`created_at` | datetime| not null|
+|`updated_at`| datetime| not null|	
+
+* `board_id` references the `boards` table. A board has many pins and a pin belongs to a many boards.
