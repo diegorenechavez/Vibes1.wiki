@@ -12,7 +12,7 @@
 ### 3. Discover Feed on Home Page (2 days)
 * Users can discover content on home page
 * Logged in users can add content from homepage to a mood board
-### 4. Follows (1)
+### 4. Follows (2 days)
 * The logged in user can follow other public mood boards created by other users
 * Users can pin to their own boards from boards they already follow
 ### 5. Boards and Pins (3 Days)
