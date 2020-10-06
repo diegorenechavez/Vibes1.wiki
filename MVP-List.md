@@ -1,6 +1,6 @@
 #  WELCOME TO VIBES
 
-## Vibes, a Pinterest clone, is a digital mood board application that allows users to publicly or privately create mood boards under various categories in order to garner inspiration.
+## Vibes, a Pinterest clone, is a digital mood board application that allows users to publicly or privately create mood boards under various categories in order to garner inspiration for projects of their choice.
 
 ### 1.  Hosting on Heroku 
 
