@@ -4,5 +4,5 @@ Vibes is place where great ideas begin. Here users can create endless mood board
 link to live page:
 
 * [MVP List](https://github.com/diegorenechavez/Vibes/wiki/MVP-List)
-* [Schema](https://github.com/diegorenechavez/Vibes/wiki/Schema)
 * [Sample State](https://github.com/diegorenechavez/Vibes/wiki/sample-state)
+* [Schema](https://github.com/diegorenechavez/Vibes/wiki/Schema)
