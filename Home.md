@@ -2,3 +2,7 @@
 Vibes is place where great ideas begin. Here users can create endless mood boards to stimulate creativity in order garner inspiration to create fabulous DIYs, cocktail recipes and more!
 
 link to live page:
+
+* [MVP List](https://github.com/diegorenechavez/Vibes/wiki/MVP-List)
+* [Schema](https://github.com/diegorenechavez/Vibes/wiki/Schema)
+* [Sample State](https://github.com/diegorenechavez/Vibes/wiki/sample-state)
