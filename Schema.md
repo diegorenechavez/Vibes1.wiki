@@ -44,7 +44,7 @@
 |column name   	| data type  	|details/constraints |   	
 |---	|---	|---	|
 |`pin_id`   	|  integer | not null, primary key    	|   
-|board_id| integer |not null|	
+|`board_id`| integer |not null|	
 | `description`  	| string  |not null   	|   	
 |`created_at` | datetime| not null|
 |`updated_at`| datetime| not null|	
