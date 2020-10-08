@@ -6,3 +6,5 @@ link to live page:
 * [MVP List](https://github.com/diegorenechavez/Vibes/wiki/MVP-List)
 * [Sample State](https://github.com/diegorenechavez/Vibes/wiki/sample-state)
 * [Schema](https://github.com/diegorenechavez/Vibes/wiki/Schema)
+* [Backend Routes](https://github.com/diegorenechavez/Vibes/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/diegorenechavez/Vibes/wiki/Frontend-Routes)
