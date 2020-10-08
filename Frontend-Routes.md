@@ -6,7 +6,7 @@
      SessionForm
 * /feed
     - pinsIndex
-      - pinIndexItem
+      - pinsIndexItem
 * /users/:userId
      - ProfileComponent
      - BoardIndex
