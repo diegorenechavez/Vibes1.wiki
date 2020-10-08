@@ -15,5 +15,5 @@
      - BoardForm
 * /boards/:boardsId
      - BoardShow
-* /chirps/:chirpId/edit
-     - ChirpForm
+* /boards/:boardId/edit
+     - BoardForm
