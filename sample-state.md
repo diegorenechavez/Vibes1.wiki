@@ -6,12 +6,11 @@
       1: {
         id: 1,
         description: "pina colada recipe",
-        board_id: 9,
       },
       2: {
         id: 2,
         body: "Mojito recipe",
-        board_id: 13,
+       
       },
       3: {
         id: 3,
