@@ -40,7 +40,7 @@
 |`updated_at`| datetime| not null|	
 
 
-# **`joins`**
+# **`pin_boards`**
 |column name   	| data type  	|details/constraints |   	
 |---	|---	|---	|
 |`pin_id`   	|  integer | not null, primary key    	|   
