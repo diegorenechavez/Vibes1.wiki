@@ -40,11 +40,18 @@
         description: "at home DIY",
         userId: 11
        },
-}
-  },
-  board_pins:{
-   boardId: 1,
-   pinId: 9
+},
+ board_pins: {
+      2: {
+         id: 2,
+         boardId: 1, 
+         pinId: 9
+      },
+      3: {
+         id: 3,
+         boardId: 4,
+         pinId: 11
+      } 
 },
   ui: {
     loading: true/false
