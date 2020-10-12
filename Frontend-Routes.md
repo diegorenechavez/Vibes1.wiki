@@ -1,19 +1,19 @@
-* /
+* `/`
 * Splash
-* /login
+* `/login`
      SessionForm
-* /signup
+* `/signup`
      SessionForm
-* /feed
+* `/feed`
     - pinsIndex
       - pinsIndexItem
-* /users/:userId
+* `/users/:userId`
      - ProfileComponent
      - BoardIndex
      - BoardIndexItem
-* /boards/new
+* `/boards/new`
      - BoardForm
-* /boards/:boardsId
+* `/boards/:boardsId`
      - BoardShow
-* /boards/:boardId/edit
+* `/boards/:boardId/edit`
      - BoardForm
