@@ -41,7 +41,7 @@
         userId: 11
        },
 },
- board_pins: {
+   board_pins: {
       2: {
          id: 2,
          boardId: 1, 
