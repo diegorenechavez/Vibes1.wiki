@@ -15,8 +15,11 @@
 * `PATCH /api/boards/:id` - edit a board
 * `DELETE /api/boards/:id` - remove a board
 ### `pins`
-* `POST` /api/pins/:board_id/ - save a pin
+* `GET` /api/pins/:board_id/ - show a pin
 * `DELETE` /api/pins/:board_id/- delete a pin
+### `pin_boards`
+* `POST` /api/boards/:board_id/pins 
+* `DELETE` /api/pins/:id
 
 
  Pages 6
