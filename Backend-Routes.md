@@ -16,7 +16,7 @@
 * `DELETE /api/boards/:id` - remove a board
 ### `pins`
 * `GET /api/pins/:id/`- show a pin
-* `DELETE` /api/pins/:id/`- delete a pin
+* `DELETE /api/pins/:id/`- delete a pin
 ### `pin_boards`
 * `POST` /api/boards/:board_id/pins 
 * `DELETE` /api/pins/:id
